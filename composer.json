@@ -1,7 +1,10 @@
 {
-  "name": "pimcore/skeleton",
+  "name": "resume-haven/resume-haven-pimcore",
+  "description": "Resume Haven Pimcore Projekt based on pimcore/skeleton",
   "type": "project",
   "license": "proprietary",
+  "homepage": "https://github.com/pimcore/skeleton",
+  "extra": { "based-on": "pimcore/skeleton" },
   "config": {
     "optimize-autoloader": true,
     "sort-packages": true,
